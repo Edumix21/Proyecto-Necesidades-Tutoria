@@ -1,0 +1,37 @@
+a.custom-link {
+    color: inherit; /* usa el color de texto normal */
+    text-decoration: none; /* sin subrayado */
+  }
+  
+  a.custom-link:hover {
+    color: #267dfd; /* resalta en azul al pasar el mouse */
+    text-decoration: none; /* sin subrayado */
+  }
+
+  :root {
+    --bg-color: #f8f9fa;
+    --text-color: #212529;
+    --card-bg:    #ffffff;
+    --card-border:#dee2e6;
+  }
+  
+  /* Tema oscuro */
+  .dark-mode {
+    --bg-color: #121212;
+    --text-color: #e0e0e0;
+    --card-bg:    #1e1e1e;
+    --card-border:#333333;
+  }
+  
+  body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+  }
+  
+  .card {
+    background-color: var(--card-bg);
+    border-color: var(--card-border);
+  }
+  
+  /* Asegúrate de cubrir también tablas, formularios, navbar, footer, etc. */
+  
