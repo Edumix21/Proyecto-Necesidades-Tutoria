@@ -3,6 +3,8 @@
 
 El sistema permite a docentes y administradores visualizar riesgos académicos, generar alertas y ofrecer recomendaciones personalizadas, con el objetivo de prevenir el rezago escolar.
 
+![Uso de proyecto-necesidades-tutoria](https://github.com/user-attachments/assets/83dcfc9b-d32f-4010-a6c1-3e05f0844316)
+
 OBJETIVO DEL PROYECTO
 
 Desarrollar una plataforma web que analice información académica y conductual de los estudiantes para predecir la probabilidad de que requieran apoyo tutorial adicional, facilitando la toma de decisiones educativas.
